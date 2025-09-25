@@ -1,0 +1,409 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5967ac88990d45b419ee572f09b5f491, type: 3}
+  m_Name: Level_8
+  m_EditorClassIdentifier: 
+  num: 8
+  moves: 22
+  colors: 5
+  size: {x: 7, y: 6}
+  stars:
+    array: 200300006c070000280a0000
+  targets:
+    array:
+    - index: 0
+      target: {fileID: 11400000, guid: 8d0403e7cfbb04e4ca129557c813c347, type: 2}
+      count:
+        values: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+    - index: 8
+      target: {fileID: 11400000, guid: acb0e254142d0bb49abd009cd607097a, type: 2}
+      count:
+        values: 0500000005000000050000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  Blocks:
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 522f7bfbf995ee544bb97091a7f4fbec, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: b5e294e67cfe6c147bb63ff65cadc62b, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 0
+    prefab: {fileID: 0}
+    color: 0
+    icon: {fileID: 0}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 0
+    prefab: {fileID: 0}
+    color: 0
+    icon: {fileID: 0}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 0
+    prefab: {fileID: 0}
+    color: 0
+    icon: {fileID: 0}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 0
+    prefab: {fileID: 0}
+    color: 0
+    icon: {fileID: 0}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 0
+    prefab: {fileID: 0}
+    color: 0
+    icon: {fileID: 0}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 876b943c49cf11143b2f2a0806fb6834, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 49ba532377c49ec439c95d6543f3e690, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 0db2adcc9846df34f8e79b21ac345c2e, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 6a77d1e751f82454c9191e691fb4d329, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 2de0db976c83f1e4bbaaa2508006e24a, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: d11fa6678f03fc446a97b6eccba28689, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 0cdffe84a6c9c044780b05b66fc724c2, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: bf2c7ecd2460903419ec1c9b9de9d77b, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: fa4e3f5edf2efdb43b99cbf6c01837eb, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 22cc6a94ed7aef04ca6c313918891384, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: fa4e3f5edf2efdb43b99cbf6c01837eb, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 22cc6a94ed7aef04ca6c313918891384, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 2de0db976c83f1e4bbaaa2508006e24a, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: d11fa6678f03fc446a97b6eccba28689, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 876b943c49cf11143b2f2a0806fb6834, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 49ba532377c49ec439c95d6543f3e690, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 0
+    prefab: {fileID: 0}
+    color: 0
+    icon: {fileID: 0}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 0
+    prefab: {fileID: 0}
+    color: 0
+    icon: {fileID: 0}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 0
+    prefab: {fileID: 0}
+    color: 0
+    icon: {fileID: 0}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 0
+    prefab: {fileID: 0}
+    color: 0
+    icon: {fileID: 0}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 0
+    prefab: {fileID: 0}
+    color: 0
+    icon: {fileID: 0}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0

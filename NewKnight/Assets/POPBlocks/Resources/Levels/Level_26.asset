@@ -1,0 +1,395 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5967ac88990d45b419ee572f09b5f491, type: 3}
+  m_Name: Level_26
+  m_EditorClassIdentifier: 
+  num: 26
+  moves: 25
+  colors: 5
+  size: {x: 6, y: 6}
+  stars:
+    array: 5e010000d0070000d80e0000
+  targets:
+    array:
+    - index: 0
+      target: {fileID: 11400000, guid: 8d0403e7cfbb04e4ca129557c813c347, type: 2}
+      count:
+        values: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+    - index: 11
+      target: {fileID: 11400000, guid: 3c9b62cfd5fa7aa449bdb94f894e44f8, type: 2}
+      count:
+        values: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+    - index: 7
+      target: {fileID: 11400000, guid: 305ab71152d2f504985645e1f33cecc2, type: 2}
+      count:
+        values: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  Blocks:
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: b5647d1ce5e952c4b8a3dfd168a605b1, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 3f2f99b23d06f2c4ab3c26cb0a6cc457, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 876b943c49cf11143b2f2a0806fb6834, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 49ba532377c49ec439c95d6543f3e690, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 891b49f6dceae994995556804481b592, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: b012330467eefc64b9cf7ae147063e50, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 857bd063179dd2446b7a8414d20c9011, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 70fc006db063bdf448119b15363c4805, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 0db2adcc9846df34f8e79b21ac345c2e, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 6a77d1e751f82454c9191e691fb4d329, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 242fec306d4cb05499b80da613956f5f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: db86b7908713a1041a357746b58be4b5, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 891b49f6dceae994995556804481b592, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: b012330467eefc64b9cf7ae147063e50, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 0cdffe84a6c9c044780b05b66fc724c2, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: bf2c7ecd2460903419ec1c9b9de9d77b, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 876b943c49cf11143b2f2a0806fb6834, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 49ba532377c49ec439c95d6543f3e690, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: b236b8ad3da1e7b46b4dc1e3567c3aa2, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: c4fd71bbeadd8614188c121ec0530f82, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 242fec306d4cb05499b80da613956f5f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: db86b7908713a1041a357746b58be4b5, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 876b943c49cf11143b2f2a0806fb6834, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 49ba532377c49ec439c95d6543f3e690, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: a87d5fd76398392459db4e750ece87cb, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: b064c119c628df94d81c3d189aa0bf4f, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: fa4e3f5edf2efdb43b99cbf6c01837eb, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 22cc6a94ed7aef04ca6c313918891384, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: b236b8ad3da1e7b46b4dc1e3567c3aa2, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: c4fd71bbeadd8614188c121ec0530f82, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0
+  - type: 2
+    prefab: {fileID: 3640192097045036810, guid: 438372e060b903d46be1649479c2166f, type: 3}
+    color: 0
+    icon: {fileID: 2800000, guid: 529789f9ed3dc7540b98ee8b3cdc1458, type: 3}
+    layer: 0
+    overlapBlockObject: {fileID: 0}
+    layers: []
+    size: {x: 1, y: 1}
+    secondClick: 0
+    rotate: 0

@@ -1,0 +1,4 @@
+repository "NewKnight@tj_wechat_os_qy07m3cwgvq2yn2pfpp0noapo@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
