@@ -13,8 +13,6 @@ namespace POPBlocks.Scripts.Items
     {
 
         // ÆÕÍ¨µØ¿é ºÍ
-        //
-
         public delegate void OnRedMoveChange(Item item);
         public static event OnRedMoveChange ValueRedMove;
 

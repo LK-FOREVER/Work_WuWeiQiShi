@@ -8,7 +8,6 @@ using System.Net;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
-//using UnityEngine.UIElements;
 
 public class LoadSceneManager : MonoBehaviour
 {
@@ -21,12 +20,11 @@ public class LoadSceneManager : MonoBehaviour
     public float speed = 0.1f;
     public Button startGameBut;
     private bool isContinue = false;
-    public GameObject antiAddictionTips;//防沉迷弹窗
-    public Button IKnowBtn;//防沉迷弹窗“我知道了”按钮
+    public GameObject antiAddictionTips;
+    public Button IKnowBtn;
 
     private void Start()
     {
-        //健康公告
         health.gameObject.SetActive(true);
         Sequence sq = DOTween.Sequence();
         sq.AppendInterval(5)
@@ -53,7 +51,6 @@ public class LoadSceneManager : MonoBehaviour
         }
         else
         {
-            //健康公告
             health.gameObject.SetActive(true);
             Sequence sq1 = DOTween.Sequence();
             sq1.AppendInterval(5)
@@ -71,7 +68,6 @@ public class LoadSceneManager : MonoBehaviour
     public void StartBut()
     {
 #if UNITY_EDITOR
-        // 点击开始按钮后，开始加载下一个场景
         string str = "{\"adult_level\":\"high\",\"is_holiday\":\"false\",\"user_id\":\"123456789\",\"nickname\":\"q735105511\",\"timestamp\":\"2024-11-19T09:15:00Z\"}";
         LoginParam param = JsonUtility.FromJson<LoginParam>(str);
         GameManager.Instance.Init(param);
@@ -79,7 +75,6 @@ public class LoadSceneManager : MonoBehaviour
         StartCoroutine(GameProgress());
 
 #elif UNITY_ANDROID
-     // Android平台SDK调用
       AndroidJavaClass unityPlayerClass = new AndroidJavaClass("com.unity3d.player.UnityPlayer");
       AndroidJavaObject unityActivity = unityPlayerClass.GetStatic<AndroidJavaObject>("currentActivity");
       unityActivity.Call("login");
@@ -87,7 +82,7 @@ public class LoadSceneManager : MonoBehaviour
     }
 
 
-    //SDK回调
+    //SDK
     public void LoginCallBack(string str)
     {
         Debug.Log(str);
@@ -108,36 +103,11 @@ public class LoadSceneManager : MonoBehaviour
 
         isStartTimer = true;
 
-        // 登陆信息返回后，开始加载下一个场景
-
         StartCoroutine(GameProgress());
     }
 
     IEnumerator GameProgress()
     {
-        //yield return null;
-        //Progress.gameObject.SetActive(true);
-        //// AsyncOperation operation = SceneManager.LoadSceneAsync("main");
-        //AsyncOperation operation = SceneManager.LoadSceneAsync("game");
-        //operation.allowSceneActivation = false;
-        //PlayerPrefs.SetInt("UIhe", 0);
-        //while (isStartTimer)
-        //{
-        //    timer += Time.deltaTime * 1;
-        //    Progress.value = timer;
-
-        //    if (timer >= totalTime)
-        //    {
-        //        operation.allowSceneActivation = true;
-        //        Progress.value = 1;
-        //        isStartTimer = false;
-        //        timer = 0;
-
-        //    }
-        //    yield return null;
-        //}
-
-        //重置进度条
         Progress.gameObject.SetActive(true);
         Progress.value = 0;
         AsyncOperation asyncLoad;
@@ -157,17 +127,6 @@ public class LoadSceneManager : MonoBehaviour
             }
             yield return null;
         }
-
-        //等待场景加载
-        //while (!asyncLoad.isDone)
-        //{
-        //    //更新进度条
-        //    Progress.value = asyncLoad.progress;
-
-        //    //等待一帧以更新UI
-        //    yield return null;
-
-        //}
     }
 
     public void StartGame()

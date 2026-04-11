@@ -22,11 +22,5 @@ public class ItemInfo : MonoBehaviour
         Down,
         Left,
         Right
-
-
     }
-
-
-
-
 }
